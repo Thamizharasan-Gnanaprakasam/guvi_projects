@@ -1,0 +1,13 @@
+{
+  "dataset": {
+    "path": "dataset",
+    "file_type": "*"
+  },
+  "database": {
+    "user": "root",
+    "password": "mysql@2026",
+    "host": "localhost",
+    "port": 3306,
+    "db": "LOGISTICS"
+  }
+}
