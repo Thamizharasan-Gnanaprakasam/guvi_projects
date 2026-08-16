@@ -1,0 +1,12 @@
+torch
+torchvision
+scikit-learn
+fastapi
+uvicorn
+streamlit
+pillow
+numpy
+pandas
+pytest
+requests
+python-multipart
